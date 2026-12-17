@@ -5,13 +5,5 @@
         <link>https://actemiummaintenancedunkerque.github.io/rss-actu/rss/vinci/presse.rss</link>
         <description>Flux RSS contenant les informations sur les communiqués de presse du site de VINCI, généré par un script de scrapping</description>
 
-        <item>
-            <title>Mise en oeuvre du programme de rachat d’actions propres</title>
-            <link>https://www.vinci.com/newsroom/communiques-presse/mise-en-oeuvre-du-programme-de-rachat-dactions-propres-42</link>
-            <description>Vinci a conclu le 25 mars 2026 avec un prestataire de service d’investissement une convention d’achat d’actions dans le cadre de son programme de rachat d’actions. Cette convention, valable du 26 mars au 7 mai 2026 au plus tard, mandate le prestataire pour acquérir, au nom de Vinci, des actions Vinci jusqu’à hauteur de 250 millions d’euros. Le prix d’achat des actions ne pourra pas dépasser celui fixé par l’assemblée générale mixte de Vinci.</description>
-            <pubDate>25 mars 2026</pubDate>
-            <enclosure url="https://www.vinci.com/themes/custom/vinci_corp/images/img-placeholder.jpg" type="image/jpeg" />
-        </item>
-
     </channel>
 </rss>
